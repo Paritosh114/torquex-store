@@ -45,4 +45,4 @@ Designer & full-stack engineer — brand/design system, store engineering & data
 
 ---
 
-<sub>This case study is for portfolio purposes; product names and branding belong to their respective owners.</sub>
+<sub>Designed, built & optimised by me (client project — brand belongs to its owner).</sub>
