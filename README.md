@@ -42,7 +42,7 @@ Image sizes before and after, measured on the live site.
 
 ## My role
 
-Founder of TapCards LLC. I led the project end to end: brand and design system, store engineering & data, SEO, and a measurable performance overhaul.
+Founder, TapCards LLC. I led the project end to end: brand and design system, store engineering & data, SEO, and a measurable performance overhaul.
 
 ---
 
